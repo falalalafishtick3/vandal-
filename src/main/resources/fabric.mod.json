@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "hackclient",
+  "version": "${version}",
+  "name": "HackClient",
+  "description": "Modular client with Combat, Movement, Player and Render categories.",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "dev.hackclient.HackClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
